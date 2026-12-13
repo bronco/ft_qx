@@ -4,6 +4,14 @@ if (obj.Variables.data.topthreads) {
   obj.Variables.data.topthreads = [];
 }
 
+if (obj.Variables.data.newtopthreads) {
+  obj.Variables.data.newtopthreads = [];
+}
+
+if (obj.Variables.data.annlist) {
+  obj.Variables.data.annlist = [];
+}
+
 if (obj.Variables.notice) {
   obj.Variables.notice.newprompt = "0";
 }
