@@ -11,7 +11,7 @@ IP-CIDR,118.89.204.198/32,REJECT,no-resolve
 
 [URL Rewrite]
 ^https?:\/\/ptf\.flyertrip\.com\/common\/cf\/(.*)\.(png|jpg|jpeg|gif) reject-img
-^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=advis reject-dict
+^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=advis _ reject
 ^https?:\/\/oss\.umetrip\.com\/fs\/((?:car|train|mall|store)|advert(?!\/icon\/))\/ reject-img
 
 
