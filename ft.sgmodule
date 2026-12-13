@@ -1,6 +1,6 @@
 #!name=飞客茶馆去广告
-#!desc=去除飞科茶馆APP中的广告和推广信息
-#!category=论坛
+#!desc=去除飞客茶馆APP中的广告和推广信息
+#!category=Social
 
 
 [Rule]
@@ -10,9 +10,9 @@ IP-CIDR,118.89.204.198/32,REJECT,no-resolve
 
 
 [URL Rewrite]
-^https?:\/\/ptf\.flyertrip\.com\/common\/cf\/(.*)\.(png|jpg|jpeg|gif) reject-img
+^https?:\/\/ptf\.flyertrip\.com\/common\/cf\/(.*)\.(png|jpg|jpeg|gif) _ reject
 ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=advis _ reject
-^https?:\/\/oss\.umetrip\.com\/fs\/((?:car|train|mall|store)|advert(?!\/icon\/))\/ reject-img
+^https?:\/\/oss\.umetrip\.com\/fs\/((?:car|train|mall|store)|advert(?!\/icon\/))\/ _ reject
 
 
 [Script]
