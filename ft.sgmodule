@@ -11,7 +11,6 @@ IP-CIDR,118.89.204.198/32,REJECT,no-resolve
 
 [URL Rewrite]
 ^https?:\/\/ptf\.flyertrip\.com\/common\/cf\/(.*)\.(png|jpg|jpeg|gif) _ reject
-^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=advis _ reject
 ^https?:\/\/oss\.umetrip\.com\/fs\/((?:car|train|mall|store)|advert(?!\/icon\/))\/ _ reject
 
 
@@ -24,6 +23,8 @@ http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/
 http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=notifications script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/notifications.js, requires-body=true, timeout=20, tag=notifications.js
 http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=users script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/users.js, requires-body=true, timeout=20, tag=users.js
 http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=hotkey script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/hotkey.js, requires-body=true, timeout=20, tag=hotkey.js
+# 广告接口不能直接 reject：请求失败时 APP 会沿用本地缓存的旧广告（如“银河赏，你的澳门旅游搭子”），改为返回空广告列表覆盖缓存
+http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=advis script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/advis.js, requires-body=true, timeout=20, tag=advis.js
 http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/.*\.php script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/notice_num.js, requires-body=true, timeout=20, tag=notice_num.js
 
 
