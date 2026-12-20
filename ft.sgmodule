@@ -23,7 +23,9 @@ http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/
 http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=forumdisplay script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/forumdisplay.js, requires-body=true, timeout=20, tag=forumdisplay.js
 http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=notifications script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/notifications.js, requires-body=true, timeout=20, tag=notifications.js
 http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=users script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/users.js, requires-body=true, timeout=20, tag=users.js
+http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/api\/mobile\/index\.php.*module=hotkey script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/hotkey.js, requires-body=true, timeout=20, tag=hotkey.js
 http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/.*\.php script-path=https://raw.githubusercontent.com/bronco/ft_qx/main/notice_num.js, requires-body=true, timeout=20, tag=notice_num.js
+
 
 
 
