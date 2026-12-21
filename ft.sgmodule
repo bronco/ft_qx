@@ -30,4 +30,4 @@ http-response ^https?:\/\/(47\.100\.65\.202|www\.flyert\.com\.cn)\/.*\.php scrip
 
 
 [MITM]
-hostname = %APPEND% oss.umetrip.com,ptf.flyertrip.com,*.bldimg.com,47.100.65.202,www.flyert.com.cn,ptf.flyertrip.com
+hostname = %APPEND% oss.umetrip.com,ptf.flyertrip.com,47.100.65.202,www.flyert.com.cn,ptf.flyertrip.com
